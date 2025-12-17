@@ -16,15 +16,19 @@
       href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lg-zoom.min.css"
+    />
   </head>
   <body>
     <header class="header">
       <header-element class="container">
         <div class="header__container">
-          <!-- <a href="./index.html" class="header__logo">
-            <span class="header__logo-text">Отель</span>
-          </a> -->
-
           <div class="hamburger-and-language">
             <button class="header__hamburger" aria-label="Open menu">
               <span
@@ -285,37 +289,73 @@
         <div class="title-container-h2">
           <h2 class="typography-h2">Фотогалерея</h2>
         </div>
-        <div class="gallery__container">
-          <img
-            src="./images/glamping/gallery/18_1759829747.webp"
-            alt="Галерея"
-            class="gallery__image"
-          />
-          <img
-            src="./images/glamping/gallery/2ead8e32b1618f42b5ae11194c0a195b449e8f34.jpeg"
-            alt="Галерея"
-            class="gallery__image"
-          />
-          <img
-            src="./images/glamping/gallery/5cce6bbc-d8c8-4916-b51a-b2bfc4a3184f.jpg"
-            alt="Галерея"
-            class="gallery__image"
-          />
-          <img
-            src="./images/glamping/gallery/e7992b6ffbd85f414b55bc7ec73f65cc09798576.jpeg"
-            alt="Галерея"
-            class="gallery__image"
-          />
-          <img
-            src="./images/glamping/gallery/Glemping_otel_Atmosfera_12_44edfe82e6.webp"
-            alt="Галерея"
-            class="gallery__image"
-          />
-          <img
-            src="./images/glamping/gallery/L_height.webp"
-            alt="Галерея"
-            class="gallery__image"
-          />
+        <div class="gallery__container" id="lightgallery">
+          <a
+            href="./images/glamping/gallery/18_1759829747.webp"
+            data-lg-size="1600-1067"
+            class="gallery__item"
+          >
+            <img
+              src="./images/glamping/gallery/18_1759829747.webp"
+              alt="Галерея"
+              class="gallery__image"
+            />
+          </a>
+          <a
+            href="./images/glamping/gallery/2ead8e32b1618f42b5ae11194c0a195b449e8f34.jpeg"
+            data-lg-size="1600-1067"
+            class="gallery__item"
+          >
+            <img
+              src="./images/glamping/gallery/2ead8e32b1618f42b5ae11194c0a195b449e8f34.jpeg"
+              alt="Галерея"
+              class="gallery__image"
+            />
+          </a>
+          <a
+            href="./images/glamping/gallery/5cce6bbc-d8c8-4916-b51a-b2bfc4a3184f.jpg"
+            data-lg-size="1600-1067"
+            class="gallery__item"
+          >
+            <img
+              src="./images/glamping/gallery/5cce6bbc-d8c8-4916-b51a-b2bfc4a3184f.jpg"
+              alt="Галерея"
+              class="gallery__image"
+            />
+          </a>
+          <a
+            href="./images/glamping/gallery/e7992b6ffbd85f414b55bc7ec73f65cc09798576.jpeg"
+            data-lg-size="1600-1067"
+            class="gallery__item"
+          >
+            <img
+              src="./images/glamping/gallery/e7992b6ffbd85f414b55bc7ec73f65cc09798576.jpeg"
+              alt="Галерея"
+              class="gallery__image"
+            />
+          </a>
+          <a
+            href="./images/glamping/gallery/Glemping_otel_Atmosfera_12_44edfe82e6.webp"
+            data-lg-size="1600-1067"
+            class="gallery__item"
+          >
+            <img
+              src="./images/glamping/gallery/Glemping_otel_Atmosfera_12_44edfe82e6.webp"
+              alt="Галерея"
+              class="gallery__image"
+            />
+          </a>
+          <a
+            href="./images/glamping/gallery/L_height.webp"
+            data-lg-size="1600-1067"
+            class="gallery__item"
+          >
+            <img
+              src="./images/glamping/gallery/L_height.webp"
+              alt="Галерея"
+              class="gallery__image"
+            />
+          </a>
         </div>
       </section>
 
@@ -447,5 +487,21 @@
         </p>
       </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/zoom/lg-zoom.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const gallery = document.getElementById("lightgallery");
+        if (gallery) {
+          lightGallery(gallery, {
+            plugins: [lgZoom],
+            speed: 500,
+            download: false,
+            actualSize: false,
+            showZoomInOutIcons: true,
+          });
+        }
+      });
+    </script>
   </body>
 </html>
