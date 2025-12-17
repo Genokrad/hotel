@@ -204,10 +204,6 @@ function getSplideBreakpoints(slidesCount) {
   }
 }
 
-(function () {
-  emailjs.init("Hn9ySpjdSSjOfx4r-");
-})();
-
 document.addEventListener('DOMContentLoaded', function () {
   const contactForm = document.getElementById('contacts-form');
   const textareaCounter = contactForm.querySelector('.contacts__input-container-textarea-counter');
@@ -222,43 +218,4 @@ document.addEventListener('DOMContentLoaded', function () {
       event.target.value = value.slice(0, 180);
     }
   });
-
-  if (contactForm) {
-    contactForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      const submitButton = contactForm.querySelector('button[type="submit"]');
-      const originalText = submitButton.textContent;
-
-      submitButton.textContent = 'Відправляємо...';
-      submitButton.disabled = true;
-
-      const formData = {
-        to_name: 'УКРОПТЕР',
-        to_email: 'pm.ukropter@gmail.com',
-        from_name: contactForm.querySelector('#name').value,
-        from_phone: contactForm.querySelector('#tel').value,
-        from_email: contactForm.querySelector('#email').value,
-        message: contactForm.querySelector('#message').value,
-        reply_to: contactForm.querySelector('#email').value
-      };
-
-      console.log('Sending form data:', formData);
-
-      emailjs.send('service_axm24vo', 'template_yx8oeea', formData)
-        .then(function (response) {
-          console.log('SUCCESS!', response.status, response.text);
-          alert('Дякуємо! Ваше повідомлення успішно відправлено.');
-          contactForm.reset();
-        }, function (error) {
-          console.log('FAILED...', error);
-          console.log('Error details:', error.text);
-          alert('Вибачте, сталася помилка при відправці. Спробуйте ще раз.');
-        })
-        .finally(() => {
-          submitButton.textContent = originalText;
-          submitButton.disabled = false;
-        });
-    });
-  }
 });

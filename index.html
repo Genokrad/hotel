@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ua">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Укроптер</title>
+    <title>Отель</title>
     <link
       rel="stylesheet"
       href="https://unpkg.com/modern-normalize@2.0.0/modern-normalize.css"
@@ -22,31 +22,16 @@
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
-
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
-    />
   </head>
   <body>
     <header class="header">
       <header-element class="container">
         <div class="header__container">
-          <a href="./index.html">
-            <img
-              src="./images/logo.svg"
-              alt="logo"
-              class="header__logo-img"
-              loading="lazy"
-              fetchpriority="low"
-            />
-          </a>
+          <!-- <a href="./index.html" class="header__logo">
+            <span class="header__logo-text">Отель</span>
+          </a> -->
 
           <div class="hamburger-and-language">
-            <a class="language-button" href="./eng/">ENG</a>
             <button class="header__hamburger" aria-label="Open menu">
               <span
                 class="header__hamburger-line header__hamburger-line--top"
@@ -59,71 +44,36 @@
               ></span>
             </button>
           </div>
-          <div class="header__buttons-container">
-            <a class="language-button" href="./eng/">ENG</a>
-            <div class="header__buttons">
-              <a class="button-primary" href="./index.html#contacts-form">
-                Замовити
-              </a>
-              <a class="button-secondary" href="./pages/bank/"> Підтримати </a>
-            </div>
-          </div>
         </div>
 
         <div class="header__dropdown">
           <nav class="header__nav">
             <ul class="header__nav-list">
               <li class="header__nav-item">
-                <a href="./index.html#about-company" class="menu-link">
-                  Про компанію
+                <a href="#about-hotel" class="menu-link">
+                  Информация об отеле
                 </a>
               </li>
               <li class="header__nav-item">
-                <a href="./index.html#our-developments" class="menu-link">
-                  Наші розробки
-                </a>
+                <a href="#services" class="menu-link"> Услуги </a>
               </li>
               <li class="header__nav-item">
-                <a href="./index.html#reviews" class="menu-link"> Відгуки </a>
+                <a href="#tariffs" class="menu-link"> Тарифы </a>
               </li>
               <li class="header__nav-item">
-                <a href="./index.html#media" class="menu-link"> Медіа </a>
+                <a href="#gallery" class="menu-link"> Фотогалерея </a>
               </li>
               <li class="header__nav-item">
-                <a href="./index.html#contacts" class="menu-link"> Контакти </a>
+                <a href="#contacts" class="menu-link"> Контакты </a>
               </li>
             </ul>
           </nav>
-          <div class="header__buttons">
-            <a class="button-primary" href="./index.html#contacts-form">
-              Замовити <span class="button-primary__text">дрон</span>
-            </a>
-            <a class="button-secondary" href="./pages/bank/">
-              Підтримати
-              <span class="button-secondary__text">виробництво</span>
-            </a>
-          </div>
-          <a class="language-button" href="./eng/">ENG</a>
-          <ul class="header__social-list">
-            <li class="header__social-item">
-              <a
-                href="https://www.instagram.com/ukropter/"
-                target="_blank"
-                class="social-link"
-              >
-                <svg class="social-icon">
-                  <use href="./images/sprite.svg#icon-Instagram-Icon"></use>
-                </svg>
-              </a>
-            </li>
-          </ul>
         </div>
       </header-element>
     </header>
 
     <script src="./js/header.js"></script>
 
-    <script src="/index.js"></script>
     <main>
       <section class="hero">
         <div class="container">
@@ -131,73 +81,52 @@
             <h1 class="hero__title">
               <span class="text-stack">
                 <span class="typography-h1 text-base"
-                  >технології
-                  <span class="hero__title-span">перемоги</span></span
+                  >Космос Атмосфера Приморье Резорт</span
                 >
                 <span aria-hidden="true" class="typography-h1 text-pattern"
-                  >технології
-                  <span class="hero__title-span">перемоги</span></span
+                  >Космос Атмосфера Приморье Резорт</span
                 >
               </span>
-              <p class="hero__subtitle hero__subtitle--desktop">
-                Створено в Україні
-                <br />
-                Випробувано в бою
-              </p>
             </h1>
             <nav class="header__nav hero__nav">
               <ul class="header__nav-list">
                 <li class="header__nav-item">
-                  <a href="#about-company" class="menu-link"> Про компанію </a>
-                </li>
-                <li class="header__nav-item">
-                  <a href="#our-developments" class="menu-link">
-                    Наші розробки
+                  <a href="#about-hotel" class="menu-link">
+                    Информация об отеле
                   </a>
                 </li>
                 <li class="header__nav-item">
-                  <a href="#reviews" class="menu-link"> Відгуки </a>
+                  <a href="#services" class="menu-link"> Услуги </a>
                 </li>
                 <li class="header__nav-item">
-                  <a href="#media" class="menu-link"> Медіа </a>
+                  <a href="#tariffs" class="menu-link"> Тарифы </a>
                 </li>
                 <li class="header__nav-item">
-                  <a href="#contacts" class="menu-link"> Контакти </a>
+                  <a href="#gallery" class="menu-link"> Фотогалерея </a>
+                </li>
+                <li class="header__nav-item">
+                  <a href="#contacts" class="menu-link"> Контакты </a>
                 </li>
               </ul>
             </nav>
           </div>
           <p class="hero__subtitle hero__subtitle--mobile">
-            Створено в Україні
-            <br />
-            Випробувано в бою
+            Lorem ipsum dolor sit amet
           </p>
-          <div class="hero__buttons hero__buttons--mobile">
-            <a class="button-primary" href="./index.html#contacts-form">
-              Замовити
-            </a>
-            <a class="button-secondary" href="./pages/bank/"> Підтримати </a>
-          </div>
-          <a href="#our-developments" class="link-primary hero__link">
-            <span>БпАК УКРОПТЕР</span>
-            <svg class="chevron-svg">
-              <use href="./images/sprite.svg#icon-chevron"></use>
-            </svg>
-          </a>
         </div>
       </section>
 
-      <section class="container about-company" id="about-company">
+      <section class="container about-company section" id="about-hotel">
         <div class="title-container-h2">
-          <h2 class="typography-h2">про компанію ukropter</h2>
+          <h2 class="typography-h2">Информация об отеле</h2>
         </div>
         <h3 class="about-company__subtitle">
           <span class="text-stack">
             <span class="text-base typography-h3"
-              >Виробляємо РЕБостійкі безпілотники і надійні наземні дрони</span
+              >Основные характеристики:</span
             >
             <span aria-hidden="true" class="text-pattern typography-h3"
-              >Виробляємо РЕБостійкі безпілотники і надійні наземні дрони</span
+              >Основные характеристики:</span
             >
           </span>
         </h3>
@@ -205,2430 +134,325 @@
           <div class="about-company__container-left">
             <ul class="about-company__list">
               <li class="about-company__item">
-                <div class="about-company__item-icon">
-                  <img src="./images/propeller.svg" alt="icon-1" />
-                </div>
                 <p class="about-company__item-text">
-                  команда професійних інженерів
+                  Формат: Глэмпинг (комфортный кемпинг) в эко-сферах.
                 </p>
               </li>
               <li class="about-company__item">
-                <div class="about-company__item-icon">
-                  <img src="./images/pin-svgrepo-com.svg" alt="icon-1" />
-                </div>
                 <p class="about-company__item-text">
-                  локальне українське виробництво
+                  Расположение: На берегу, вдали от города, с оборудованным
+                  пляжем.
                 </p>
               </li>
               <li class="about-company__item">
-                <div class="about-company__item-icon">
-                  <img src="./images/lens-svgrepo.svg" alt="icon-1" />
-                </div>
                 <p class="about-company__item-text">
-                  створено у співпраці з фахівцями ГУР та Нацгвардії
+                  Жилье: 15 круглогодичных эко-сфер с панорамными окнами.
                 </p>
               </li>
               <li class="about-company__item">
-                <div class="about-company__item-icon">
-                  <img src="./images/antenna-svgrepo.svg" alt="icon-1" />
-                </div>
                 <p class="about-company__item-text">
-                  випробувано в реальних боях з ворогом
+                  Удобства: Горячие термы (бассейны) на открытых террасах.
                 </p>
               </li>
             </ul>
-            <div class="about-company__desktop-image-container">
-              <img
-                src="./images/about-company-img-1.jpg"
-                alt="desktop-image"
-                class="about-company__desktop-image"
-              />
-              <p class="about-company__desktop-image-text">
-                Defense Tech Investment summit
-              </p>
-            </div>
           </div>
-          <div class="splide about-company__splide" id="about-company-splide">
-            <div class="splide__track">
-              <ul class="splide__list">
-                <li class="splide__slide">
-                  <img
-                    src="./images/about-company-img-2.jpg"
-                    alt="desktop-image"
-                    class="splide__item-image"
-                    loading="eager"
-                    fetchpriority="high"
-                  />
-                </li>
-                <li class="splide__slide">
-                  <img
-                    src="./images/about-company-img-3.jpg"
-                    alt="desktop-image"
-                    class="splide__item-image"
-                    loading="lazy"
-                    fetchpriority="high"
-                  />
-                </li>
-                <li class="splide__slide">
-                  <img
-                    src="./images/about-company-img-1.jpg"
-                    alt="desktop-image"
-                    class="splide__item-image"
-                    loading="lazy"
-                    fetchpriority="high"
-                  />
-                </li>
-              </ul>
-              <div class="splider-custom__arrows-container">
-                <div class="splider-custom__arrows-custom">
-                  <button
-                    class="splider-custom__arrow splider-custom__arrow--prev-custom"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="18"
-                      height="16"
-                      viewBox="0 0 18 16"
-                      fill="none"
-                    >
-                      <path
-                        d="M0 8.24107V7.75893L5.64809 0.5H10.7155L4.98827 8L10.7155 15.5H5.64809L0 8.24107ZM7.28446 8.24107V7.75893L12.9326 0.5H18L12.2727 8L18 15.5H12.9326L7.28446 8.24107Z"
-                        fill="#7E7E13"
-                      />
-                    </svg>
-                  </button>
-                  <button
-                    class="splider-custom__arrow splider-custom__arrow--next-custom"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="18"
-                      height="16"
-                      viewBox="0 0 18 16"
-                      fill="none"
-                    >
-                      <path
-                        d="M18 8.24107V7.75893L12.3519 0.5H7.28446L13.0117 8L7.28446 15.5H12.3519L18 8.24107ZM10.7155 8.24107V7.75893L5.06745 0.5H0L5.72727 8L0 15.5H5.06745L10.7155 8.24107Z"
-                        fill="#7E7E13"
-                      />
-                    </svg>
-                  </button>
-                </div>
-                <div
-                  class="about-company__splide-pagination splide__pagination"
-                ></div>
-              </div>
-            </div>
+          <div class="about-company__image-container">
+            <img
+              src="./images/glamping/5861295.webp"
+              alt="Отель"
+              class="about-company__image"
+            />
           </div>
         </div>
       </section>
 
       <section class="container advanteges section">
         <div class="title-container-h2">
-          <h2 class="typography-h2">переваги ukropter</h2>
+          <h2 class="typography-h2">Преимущества</h2>
         </div>
         <ul class="advanteges__list">
           <li class="advanteges__item">
-            <p class="advanteges__item-text">Стійкість до РЕБ</p>
+            <p class="advanteges__item-text">Уникальное расположение</p>
           </li>
           <li class="advanteges__item">
-            <p class="advanteges__item-text">Навігація без GPS по маяках</p>
+            <p class="advanteges__item-text">Индивидуальные горячие купели</p>
           </li>
           <li class="advanteges__item">
-            <p class="advanteges__item-text">Стабільна відеотрансляція</p>
+            <p class="advanteges__item-text">Круглогодичный комфорт</p>
           </li>
           <li class="advanteges__item">
-            <p class="advanteges__item-text">Розумна наземна станція</p>
+            <p class="advanteges__item-text">Развитая инфраструктура и досуг</p>
           </li>
         </ul>
       </section>
 
-      <section class="container our-developments section" id="our-developments">
+      <section class="container our-developments section" id="services">
         <div class="title-container-h2">
-          <h2 class="typography-h2">наші розробки</h2>
+          <h2 class="typography-h2">Услуги</h2>
         </div>
 
         <ul class="our-developments__list">
-          <li class="our-developments__item first">
-            <div
-              class="splide our-developments__splide"
-              id="our-developments-splide"
-            >
-              <p class="our-developments__splider-badge">
-                присвоєно код нато
-                <svg class="our-developments__splider-badge-icon">
-                  <use href="./images/sprite.svg#icon-nato"></use>
-                </svg>
-              </p>
-              <div class="splide__track">
-                <ul class="splide__list">
-                  <li class="splide__slide">
-                    <img
-                      src="./images/ukropterJpg/ukropter-complex-1.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/ukropterJpg/ukropter-complex-2.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/ukropterJpg/ukropter-complex-3.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/ukropterJpg/ukropter-complex-4.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/ukropterJpg/ukropter-complex-5.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/ukropterJpg/ukropter-complex-6.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                </ul>
-                <div class="splider-custom__arrows-container">
-                  <div class="splider-custom__arrows-custom">
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--prev-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M0 8.24107V7.75893L5.64809 0.5H10.7155L4.98827 8L10.7155 15.5H5.64809L0 8.24107ZM7.28446 8.24107V7.75893L12.9326 0.5H18L12.2727 8L18 15.5H12.9326L7.28446 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--next-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M18 8.24107V7.75893L12.3519 0.5H7.28446L13.0117 8L7.28446 15.5H12.3519L18 8.24107ZM10.7155 8.24107V7.75893L5.06745 0.5H0L5.72727 8L0 15.5H5.06745L10.7155 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                  </div>
-                  <div
-                    class="about-company__splide-pagination splide__pagination"
-                  ></div>
-                </div>
-              </div>
-            </div>
-            <div class="our-developments__item-content">
-              <h3 class="our-developments__item-title">
-                <span class="text-stack">
-                  <span class="text-base typography-h3">КОМПЛЕКС ukropter</span>
-                  <span aria-hidden="true" class="text-pattern typography-h3"
-                    >КОМПЛЕКС ukropter</span
-                  >
-                </span>
-              </h3>
-              <ul class="our-developments__technica-list">
-                <li class="our-developments__technica-item">
-                  <div class="our-developments__technica-title-container">
-                    <h4 class="typography-h4">БПЛА Бомбер</h4>
-                    <p class="our-developments__technica-data">до 2-х кг бк</p>
-                  </div>
-                  <p class="our-developments__technica-item-text">
-                    ударний дрон, призначений для точкових атак
-                  </p>
-                </li>
-                <li class="our-developments__technica-item">
-                  <div class="our-developments__technica-title-container">
-                    <h4 class="typography-h4">БПЛА Розвідник</h4>
-                    <p class="our-developments__technica-data">90-Х Zoom</p>
-                  </div>
-                  <p class="our-developments__technica-item-text">
-                    дрон, що дозволяє отримувати деталізовані зображення цілей
-                  </p>
-                </li>
-                <li
-                  class="our-developments__technica-item our-developments__technica-item--table"
-                >
-                  <div
-                    class="our-developments__technica-title-container our-developments__technica-title-container--table"
-                  >
-                    <h4 class="typography-h4">В комплектацію входить:</h4>
-                  </div>
-                  <div class="our-developments__technica-list-inner-container">
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Борт розвідник «UKROPTER»
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Борт носій «UKROPTER»
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Наземна станція управління
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Навігаційні маяки
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          2 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Зарядний пристрій
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                    </ul>
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          ноутбук трансформер
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Портативний монітор
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Пульт управління
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          2 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Акумуляторна батарея 6S4P
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          3 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Транспортний кейс для БпАК
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                </li>
-              </ul>
-              <div class="our-developments__button-container">
-                <a
-                  href="#contacts-form"
-                  class="button-order our-developments__button"
-                >
-                  Замовити
-                </a>
-                <a
-                  href="/pages/complex-ukropter"
-                  target="_blank"
-                  class="button-specifications our-developments__button"
-                >
-                  Детальніше
-                </a>
-              </div>
-            </div>
-          </li>
-          <li class="our-developments__item our-developments__item--reverse">
-            <div
-              class="splide our-developments__splide"
-              id="our-developments-splide"
-            >
-              <div class="splide__track">
-                <ul class="splide__list">
-                  <li class="splide__slide">
-                    <img
-                      src="./images/black-cat/black-cat-5.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/black-cat/black-cat-1.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/black-cat/black-cat-2.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/black-cat/black-cat-3.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/black-cat/black-cat-4.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                </ul>
-                <div class="splider-custom__arrows-container">
-                  <div class="splider-custom__arrows-custom">
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--prev-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M0 8.24107V7.75893L5.64809 0.5H10.7155L4.98827 8L10.7155 15.5H5.64809L0 8.24107ZM7.28446 8.24107V7.75893L12.9326 0.5H18L12.2727 8L18 15.5H12.9326L7.28446 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--next-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M18 8.24107V7.75893L12.3519 0.5H7.28446L13.0117 8L7.28446 15.5H12.3519L18 8.24107ZM10.7155 8.24107V7.75893L5.06745 0.5H0L5.72727 8L0 15.5H5.06745L10.7155 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                  </div>
-                  <div
-                    class="about-company__splide-pagination splide__pagination"
-                  ></div>
-                </div>
-              </div>
-            </div>
-            <div class="our-developments__item-content">
-              <h3 class="our-developments__item-title">
-                <span class="text-stack">
-                  <span class="text-base typography-h3">БПЛА BLACK CAT</span>
-                  <span aria-hidden="true" class="text-pattern typography-h3"
-                    >БПЛА BLACK CAT</span
-                  >
-                </span>
-              </h3>
-              <ul class="our-developments__technica-list">
-                <li class="our-developments__technica-item">
-                  <div class="our-developments__technica-title-container">
-                    <h4 class="typography-h4">Тепловізійна камера Topotek</h4>
-                  </div>
-                  <p class="our-developments__technica-item-text">
-                    безпілотник створений для максимальної ефективності та
-                    витривалості в бойових умовах
-                  </p>
-                </li>
-                <li
-                  class="our-developments__technica-item our-developments__technica-item--table"
-                >
-                  <div
-                    class="our-developments__technica-title-container our-developments__technica-title-container--table"
-                  >
-                    <h4 class="typography-h4">В комплектацію входить:</h4>
-                  </div>
-                  <div class="our-developments__technica-list-inner-container">
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Дрон
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          АКБ
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          4 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Наземка з трекером
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Маяки
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          2 шт.
-                        </p>
-                      </li>
-                    </ul>
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          ноутбук
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Кабель 50м
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Щогла 6м
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Захищений кейс
-                        </p>
-                        <p class="our-developments__technica-item-text-inner">
-                          1 шт.
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                </li>
-              </ul>
-              <div class="our-developments__button-container">
-                <a
-                  href="#contacts-form"
-                  class="button-order our-developments__button"
-                >
-                  Замовити
-                </a>
-                <a
-                  href="/pages/black-cat"
-                  target="_blank"
-                  class="button-specifications our-developments__button"
-                >
-                  Детальніше
-                </a>
-              </div>
-            </div>
-          </li>
           <li class="our-developments__item">
-            <div
-              class="splide our-developments__splide"
-              id="our-developments-splide"
-            >
-              <div class="splide__track">
-                <ul class="splide__list">
-                  <li class="splide__slide">
-                    <img
-                      src="./images/djura/djura-1.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                  <li class="splide__slide">
-                    <img
-                      src="./images/djura/djura-2.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                </ul>
-                <div class="splider-custom__arrows-container">
-                  <div class="splider-custom__arrows-custom">
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--prev-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M0 8.24107V7.75893L5.64809 0.5H10.7155L4.98827 8L10.7155 15.5H5.64809L0 8.24107ZM7.28446 8.24107V7.75893L12.9326 0.5H18L12.2727 8L18 15.5H12.9326L7.28446 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--next-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M18 8.24107V7.75893L12.3519 0.5H7.28446L13.0117 8L7.28446 15.5H12.3519L18 8.24107ZM10.7155 8.24107V7.75893L5.06745 0.5H0L5.72727 8L0 15.5H5.06745L10.7155 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                  </div>
-                  <div
-                    class="about-company__splide-pagination splide__pagination"
-                  ></div>
-                </div>
-              </div>
-            </div>
             <div class="our-developments__item-content">
               <h3 class="our-developments__item-title">
                 <span class="text-stack">
-                  <span class="text-base typography-h3">НРК DJURA</span>
+                  <span class="text-base typography-h3"
+                    >Проживание в комфортабельных экосферах</span
+                  >
                   <span aria-hidden="true" class="text-pattern typography-h3"
-                    >НРК DJURA</span
+                    >Проживание в комфортабельных экосферах</span
                   >
                 </span>
               </h3>
-              <ul class="our-developments__technica-list">
-                <li class="our-developments__technica-item">
-                  <div class="our-developments__technica-title-container">
-                    <h4 class="typography-h4">Aвтономна платформа</h4>
-                  </div>
-                  <p class="our-developments__technica-item-text">
-                    Платформа здатна доставляти вантажі, медичне обладнання та
-                    інші критично важливі ресурси, сприяючи збереженню життя
-                    бійців
-                  </p>
-                </li>
-                <li
-                  class="our-developments__technica-item our-developments__technica-item--table"
-                >
-                  <div
-                    class="our-developments__technica-title-container our-developments__technica-title-container--table"
-                  >
-                    <h4 class="typography-h4">Характеристики:</h4>
-                  </div>
-                  <div class="our-developments__technica-list-inner-container">
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Корисний вантаж — до 170 кг
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Вaгa платформи — 130 кг
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Швидкість — до 7 км/год
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Повнопривідне шасі 6×6
-                        </p>
-                      </li>
-                    </ul>
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Запас ходу (з вантажем) — до 20 км
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Керування на відстані до 3 км
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Непробивні колеса
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Можливість відеоконтролю
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                </li>
-              </ul>
-              <div class="our-developments__button-container">
-                <a
-                  href="#contacts-form"
-                  class="button-order our-developments__button"
-                >
-                  Замовити
-                </a>
-                <a
-                  href="/pages/nrk-djura"
-                  target="_blank"
-                  class="button-specifications our-developments__button"
-                >
-                  Детальніше
-                </a>
-              </div>
+              <p class="our-developments__item-text">
+                Проживание в комфортабельных экосферах с индивидуальными
+                горячими купелями: Каждая сфера оборудована всеми удобствами
+                отельного номера (санузел, мини-кухня, отопление, кондиционер) и
+                имеет собственную террасу с горячей японской купелью (фурако) с
+                морской водой, доступной круглогодично. Это обеспечивает
+                уникальный опыт релаксации с панорамным видом на Японское море.
+              </p>
+            </div>
+            <div class="our-developments__image-container">
+              <img
+                src="./images/glamping/L_height.webp"
+                alt="Услуги"
+                class="our-developments__image"
+              />
             </div>
           </li>
           <li class="our-developments__item our-developments__item--reverse">
-            <div
-              class="splide our-developments__splide"
-              id="our-developments-splide"
-            >
-              <div class="splide__track">
-                <ul class="splide__list">
-                  <li class="splide__slide">
-                    <img
-                      src="./images/platform.webp"
-                      alt="desktop-image"
-                      class="splide__item-image"
-                      loading="lazy"
-                      fetchpriority="low"
-                    />
-                  </li>
-                </ul>
-                <div class="splider-custom__arrows-container">
-                  <div class="splider-custom__arrows-custom">
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--prev-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M0 8.24107V7.75893L5.64809 0.5H10.7155L4.98827 8L10.7155 15.5H5.64809L0 8.24107ZM7.28446 8.24107V7.75893L12.9326 0.5H18L12.2727 8L18 15.5H12.9326L7.28446 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--next-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M18 8.24107V7.75893L12.3519 0.5H7.28446L13.0117 8L7.28446 15.5H12.3519L18 8.24107ZM10.7155 8.24107V7.75893L5.06745 0.5H0L5.72727 8L0 15.5H5.06745L10.7155 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                  </div>
-                  <div
-                    class="about-company__splide-pagination splide__pagination"
-                  ></div>
-                </div>
-              </div>
-            </div>
             <div class="our-developments__item-content">
               <h3 class="our-developments__item-title">
                 <span class="text-stack">
-                  <span class="text-base typography-h3">UKROPTER PLATFORM</span>
+                  <span class="text-base typography-h3"
+                    >Развитая инфраструктура</span
+                  >
                   <span aria-hidden="true" class="text-pattern typography-h3"
-                    >UKROPTER PLATFORM</span
+                    >Развитая инфраструктура</span
                   >
                 </span>
               </h3>
-              <ul class="our-developments__technica-list">
-                <li class="our-developments__technica-item">
-                  <div class="our-developments__technica-title-container">
-                    <h4 class="typography-h4">Носій ретранслятора</h4>
-                  </div>
-                  <p class="our-developments__technica-item-text">
-                    Збільшення дальності зв'язку, забезпечуючи точність,
-                    витривалість і технологічність у будь-яких умовах; утримання
-                    заданого напрямку з прив'язкою до ландшафту
-                  </p>
-                </li>
-                <li
-                  class="our-developments__technica-item our-developments__technica-item--table"
-                >
-                  <div
-                    class="our-developments__technica-title-container our-developments__technica-title-container--table"
-                  >
-                    <h4 class="typography-h4">Характеристики:</h4>
-                  </div>
-                  <div class="our-developments__technica-list-inner-container">
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Максимальна злітна маса — 4,5 кг
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Вага навантаження — до 1,5 кг
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          тактичний радіус — 5 км
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Робота без GPS
-                        </p>
-                      </li>
-                    </ul>
-                    <ul class="our-developments__technica-list-inner">
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Висота польоту — до 400 м
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          підвищена стабілізація
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          Розмір рами — 18
-                        </p>
-                      </li>
-                      <li class="our-developments__technica-item-inner">
-                        <p class="our-developments__technica-item-text-inner">
-                          час розгортання — 5 хв
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                </li>
-              </ul>
-              <div class="our-developments__button-container">
-                <a
-                  href="#contacts-form"
-                  class="button-order our-developments__button"
-                >
-                  Замовити
-                </a>
-                <a
-                  href="/pages/ukropter-platform"
-                  target="_blank"
-                  class="button-specifications our-developments__button"
-                >
-                  Детальніше
-                </a>
-              </div>
+              <p class="our-developments__item-text">
+                Развитая инфраструктура для отдыха на природе: К услугам гостей
+                приватный благоустроенный пляж с шезлонгами, банями на берегу и
+                костровыми зонами. Также предлагается прокат разнообразного
+                оборудования для активного досуга, включая квадроциклы,
+                велосипеды, сап-борды и джипы с открытым верхом, а летом
+                работает плавучий аквапарк.
+              </p>
+            </div>
+            <div class="our-developments__image-container">
+              <img
+                src="./images/glamping/glemping_otel_atmosfera_Hotel_Preview_80e6997f25.webp"
+                alt="Услуги"
+                class="our-developments__image"
+              />
             </div>
           </li>
         </ul>
       </section>
 
-      <section class="container our-partners section">
+      <section class="container section dark-bg" id="tariffs">
         <div class="title-container-h2">
-          <h2 class="typography-h2">наші партнери</h2>
+          <h2 class="typography-h2">Тарифы</h2>
         </div>
-        <div class="our-partners__marquee">
-          <ul class="our-partners__list">
-            <!-- Первый набор логотипов -->
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/usf.svg"
-                alt="partner-1"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/brave.svg"
-                alt="partner-2"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/dia.svg"
-                alt="partner-3"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/global-drone.svg"
-                alt="partner-4"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/Ministry_of_Defence_of_Ukraine_UA_logo 1.svg"
-                alt="partner-5"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/Ministry_of_Economy_of_Ukraine_UA_logo 1.svg"
-                alt="partner-6"
-                class="our-partners__item-image"
-              />
-            </li>
-            <!-- Дублированный набор для бесконечной прокрутки -->
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/usf.svg"
-                alt="partner-1"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/brave.svg"
-                alt="partner-2"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/dia.svg"
-                alt="partner-3"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/global-drone.svg"
-                alt="partner-4"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/Ministry_of_Defence_of_Ukraine_UA_logo 1.svg"
-                alt="partner-5"
-                class="our-partners__item-image"
-              />
-            </li>
-            <li class="our-partners__item">
-              <img
-                src="./images/partners/Ministry_of_Economy_of_Ukraine_UA_logo 1.svg"
-                alt="partner-6"
-                class="our-partners__item-image"
-              />
-            </li>
-          </ul>
-        </div>
-      </section>
-      <section class="container our-partners section">
-        <div class="title-container-h2">
-          <h2 class="typography-h2">стати партнером</h2>
-        </div>
-        <h3 class="our-developments__item-title start-partnership__title">
-          <span class="text-stack">
-            <span class="text-base typography-h3"
-              >інвестуй в технології, що наближають нашу спільну перемогу</span
-            >
-            <span aria-hidden="true" class="text-pattern typography-h3"
-              >інвестуй в технології, що наближають нашу спільну перемогу</span
-            >
-          </span>
-        </h3>
-        <div class="start-partnership__content">
-          <p class="start-partnership__content-text">
-            Партнерство з UKROPTER — це про вклад у технологічну незалежність
-            України та збереження життів на передовій. Ми відкриті до
-            стратегічних партнерів, які бачать у дронах майбутнє оборони й
-            хочуть бути частиною рішень, а не лише реакцій.
-          </p>
-          <a
-            href="#contacts-form"
-            class="button-order start-partnership__button"
-          >
-            стати партнером
-          </a>
-        </div>
-        <ul class="advanteges__list start-partnership__list">
-          <li class="advanteges__item">
-            <p class="advanteges__item-text">
-              Прозорість процесів та прямий зв'язок
+        <div class="tariffs__container">
+          <div class="tariffs__item">
+            <h3 class="tariffs__item-title">Экосферы (Купольные дома)</h3>
+            <p class="tariffs__item-text">
+              Круглогодичные купольные номера с панорамным видом на море,
+              мини-кухней и индивидуальной горячей купелью на террасе.
             </p>
-          </li>
-          <li class="advanteges__item">
-            <p class="advanteges__item-text">
-              Доступ до інновацій та військових технологій
+            <p class="tariffs__item-price">От 11 250 ₽ до 15 000 ₽</p>
+          </div>
+          <div class="tariffs__item">
+            <h3 class="tariffs__item-title">Новые дома</h3>
+            <p class="tariffs__item-text">
+              Капитальные строения с "умными системами", повышенной приватностью
+              и безопасностью. Это альтернатива купольным экосферам для более
+              уединенного отдыха.
             </p>
-          </li>
-          <li class="advanteges__item">
-            <p class="advanteges__item-text">
-              Реальна соціальна цінність інвестиції
+            <p class="tariffs__item-price">Уточняется при бронировании</p>
+          </div>
+          <div class="tariffs__item">
+            <h3 class="tariffs__item-title">Люкс</h3>
+            <p class="tariffs__item-text">
+              Сферы с лучшим расположением (вид на закат/рассвет) или
+              увеличенной площадью. Часто включают расширенный сервис или
+              приветственные сеты.
             </p>
-          </li>
-        </ul>
+            <p class="tariffs__item-price">От 18 000 ₽ до 22 500 ₽</p>
+          </div>
+        </div>
       </section>
 
-      <section class="our-partners section section--dark dark-bg">
-        <div class="container">
-          <div class="title-container-h2">
-            <h2 class="typography-h2">Нас обирають</h2>
-          </div>
-          <div class="our-partners__marquee">
-            <ul class="our-partners__list">
-              <!-- Первый набор логотипов -->
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/3osb.svg"
-                  alt="partner-1"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">38 Морська Піхота</p>
+      <section class="container section" id="gallery">
+        <div class="title-container-h2">
+          <h2 class="typography-h2">Фотогалерея</h2>
+        </div>
+        <div class="gallery__container">
+          <img
+            src="./images/glamping/gallery/18_1759829747.webp"
+            alt="Галерея"
+            class="gallery__image"
+          />
+          <img
+            src="./images/glamping/gallery/2ead8e32b1618f42b5ae11194c0a195b449e8f34.jpeg"
+            alt="Галерея"
+            class="gallery__image"
+          />
+          <img
+            src="./images/glamping/gallery/5cce6bbc-d8c8-4916-b51a-b2bfc4a3184f.jpg"
+            alt="Галерея"
+            class="gallery__image"
+          />
+          <img
+            src="./images/glamping/gallery/e7992b6ffbd85f414b55bc7ec73f65cc09798576.jpeg"
+            alt="Галерея"
+            class="gallery__image"
+          />
+          <img
+            src="./images/glamping/gallery/Glemping_otel_Atmosfera_12_44edfe82e6.webp"
+            alt="Галерея"
+            class="gallery__image"
+          />
+          <img
+            src="./images/glamping/gallery/L_height.webp"
+            alt="Галерея"
+            class="gallery__image"
+          />
+        </div>
+      </section>
+
+      <section class="container section dark-bg" id="contacts">
+        <div class="title-container-h2">
+          <h2 class="typography-h2">Контакты</h2>
+        </div>
+        <div class="contacts__container">
+          <div class="contacts__info">
+            <h3 class="contacts__title">
+              <span class="text-stack">
+                <span class="text-base typography-h3">Lorem ipsum</span>
+                <span aria-hidden="true" class="text-pattern typography-h3"
+                  >Lorem ipsum</span
+                >
+              </span>
+            </h3>
+            <p class="contacts__text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <ul class="contacts__contact-list">
+              <li class="contacts__contact-item">
+                <p class="contacts__contact-text">Lorem ipsum dolor</p>
               </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/14ngu.svg"
-                  alt="partner-2"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">14 бригада НГУ</p>
+              <li class="contacts__contact-item">
+                <p class="contacts__contact-text">Consectetur adipiscing</p>
               </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/47oabr.svg"
-                  alt="partner-3"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">47 ОАБр</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/ngu.svg"
-                  alt="partner-4"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">47 ОАБр</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/ngu17.svg"
-                  alt="partner-5"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">НГУ 17 бригада</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/vaf.svg"
-                  alt="partner-6"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">38 Морська Піхота</p>
-              </li>
-              <!-- Дублированный набор для бесконечной прокрутки -->
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/3osb.svg"
-                  alt="partner-1"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">38 Морська Піхота</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/14ngu.svg"
-                  alt="partner-2"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">14 бригада НГУ</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/47oabr.svg"
-                  alt="partner-3"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">47 ОАБр</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/ngu.svg"
-                  alt="partner-4"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">47 ОАБр</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/ngu17.svg"
-                  alt="partner-5"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">НГУ 17 бригада</p>
-              </li>
-              <li class="our-partners__item">
-                <img
-                  src="./images/chosen-by/vaf.svg"
-                  alt="partner-6"
-                  class="our-partners__item-image"
-                />
-                <p class="our-partners__item-text">38 Морська Піхота</p>
+              <li class="contacts__contact-item">
+                <p class="contacts__contact-text">Sed do eiusmod</p>
               </li>
             </ul>
           </div>
-        </div>
-      </section>
-      <section
-        class="our-partners section section--dark dark-bg reviews"
-        id="reviews"
-      >
-        <div class="container">
-          <div class="title-container-h2">
-            <h2 class="typography-h2">Відгуки військових</h2>
-          </div>
-          <ul class="reviews__list">
-            <li class="reviews__item">
-              <div class="reviews__item-content">
-                <img
-                  src="./images/reviews/warlord-1.png"
-                  alt="review-1"
-                  class="reviews__item-image"
-                  loading="lazy"
-                  fetchpriority="low"
-                />
-                <div class="reviews__item-info">
-                  <p class="reviews__item-name">Ілля</p>
-                  <p class="reviews__item-position">
-                    Бойовий пілот НГУ
-                    <br />
-                    Пройшов сертифіковане навчання
-                  </p>
-                </div>
-              </div>
-              <p class="reviews__item-text">
-                «Ми використовували дрони UKROPTER в інтенсивних бойових умовах.
-                Вони продемонстрували високу ефективність, працюючи під ворожим
-                РЕБ. Оператори швидко опанували керування завдяки зручному
-                інтерфейсу та навчальному курсу від GDA. Рекомендуємо до
-                співпраці.»
-              </p>
-            </li>
-            <li class="reviews__item">
-              <div class="reviews__item-content">
-                <img
-                  src="./images/reviews/warlord-2.png"
-                  alt="review-1"
-                  class="reviews__item-image"
-                  loading="lazy"
-                  fetchpriority="low"
-                />
-                <div class="reviews__item-info">
-                  <p class="reviews__item-name">Антон Векленко</p>
-                  <p class="reviews__item-position">
-                    Засновник Global Drone Academy
-                  </p>
-                </div>
-              </div>
-              <p class="reviews__item-text">
-                «Команда UKROPTER - це приклад того, як виробники повинні
-                взаємодіяти із замовниками: йти їм назустріч і постійно
-                вдосконалювати свій продукт. Раді бути партнерами та разом
-                наближати нашу перемогу.»
-              </p>
-            </li>
-            <li class="reviews__item">
-              <div class="reviews__item-content">
-                <img
-                  src="./images/reviews/warlord-3.png"
-                  alt="review-1"
-                  class="reviews__item-image"
-                  loading="lazy"
-                  fetchpriority="low"
-                />
-                <div class="reviews__item-info">
-                  <p class="reviews__item-name">«Штурман»</p>
-                  <p class="reviews__item-position">
-                    Пілот, Батальйон безпілотних систем, 3 ОШБ
-                  </p>
-                </div>
-              </div>
-              <p class="reviews__item-text">
-                «Хочемо відзначити якість продукту та професійну роботу команди.
-                Дякуємо за готовність удосконалювати продукт під наші потреби та
-                відкритість до зворотного зв'язку з бойових. Працюємо далі.»
-              </p>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="section section--dark dark-bg reviews order-process">
-        <div class="container">
-          <div class="title-container-h2">
-            <h2 class="typography-h2">Відгуки військових</h2>
-          </div>
-          <ul class="order-process__list">
-            <li class="order-process__item">
-              <p class="order-process__item-text">
-                <span class="text-stack">
-                  <span
-                    class="text-base typography-h3 order-process__item-text-number"
-                    >01</span
-                  >
-                  <span
-                    aria-hidden="true"
-                    class="text-pattern typography-h3 order-process__item-text-pattern"
-                    >01</span
-                  >
-                </span>
-                <span class="order-process__item-text-title"> Запит </span>
-              </p>
-            </li>
-            <li class="order-process__item">
-              <p class="order-process__item-text">
-                <span class="text-stack">
-                  <span
-                    class="text-base typography-h3 order-process__item-text-number"
-                    >02</span
-                  >
-                  <span
-                    aria-hidden="true"
-                    class="text-pattern typography-h3 order-process__item-text-pattern"
-                    >02</span
-                  >
-                </span>
-                <span class="order-process__item-text-title"> Погодження </span>
-              </p>
-            </li>
-            <li class="order-process__item">
-              <p class="order-process__item-text">
-                <span class="text-stack">
-                  <span
-                    class="text-base typography-h3 order-process__item-text-number"
-                    >03</span
-                  >
-                  <span
-                    aria-hidden="true"
-                    class="text-pattern typography-h3 order-process__item-text-pattern"
-                    >03</span
-                  >
-                </span>
-                <span class="order-process__item-text-title">
-                  Виготовлення
-                </span>
-              </p>
-            </li>
-            <li class="order-process__item">
-              <p class="order-process__item-text">
-                <span class="text-stack">
-                  <span
-                    class="text-base typography-h3 order-process__item-text-number"
-                    >04</span
-                  >
-                  <span
-                    aria-hidden="true"
-                    class="text-pattern typography-h3 order-process__item-text-pattern"
-                    >04</span
-                  >
-                </span>
-                <span class="order-process__item-text-title"> Передача </span>
-              </p>
-            </li>
-          </ul>
-
-          <p class="order-process__video-title">Відеозвіти</p>
-
-          <div class="video-container">
-            <div
-              class="splide our-developments__splide"
-              id="our-developments-splide"
-              data-slides-count="3"
-              data-enable-modal="true"
-            >
-              <div class="splide__track">
-                <ul class="splide__list">
-                  <li class="splide__slide">
-                    <div class="order-process__video-container">
-                      <video
-                        src="./images/video-1.MP4"
-                        class="order-process__video"
-                        loading="lazy"
-                        fetchpriority="low"
-                        preload="auto"
-                        muted
-                        poster=""
-                      ></video>
-                      <button class="order-process__slide-video-play">
-                        <svg
-                          width="30"
-                          height="30"
-                          viewBox="0 0 30 30"
-                          fill="none"
-                        >
-                          <polygon
-                            points="27,15 4.019,27.990 4.019,2.010"
-                            fill="white"
-                          />
-                        </svg>
-                      </button>
-                      <div class="order-process__video-overlay"></div>
-                    </div>
-                  </li>
-                  <li class="splide__slide">
-                    <div class="order-process__video-container">
-                      <video
-                        src="./images/video-2.MP4"
-                        class="order-process__video"
-                        loading="lazy"
-                        fetchpriority="low"
-                        preload="auto"
-                        muted
-                        poster=""
-                      ></video>
-                      <button class="order-process__slide-video-play">
-                        <svg
-                          width="30"
-                          height="30"
-                          viewBox="0 0 30 30"
-                          fill="none"
-                        >
-                          <polygon
-                            points="27,15 4.019,27.990 4.019,2.010"
-                            fill="white"
-                          />
-                        </svg>
-                      </button>
-                      <div class="order-process__video-overlay"></div>
-                    </div>
-                  </li>
-                  <li class="splide__slide">
-                    <div class="order-process__video-container">
-                      <video
-                        src="./images/video-3.MP4"
-                        class="order-process__video"
-                        loading="lazy"
-                        fetchpriority="low"
-                        preload="auto"
-                        muted
-                        poster=""
-                      ></video>
-                      <button class="order-process__slide-video-play">
-                        <svg
-                          width="30"
-                          height="30"
-                          viewBox="0 0 30 30"
-                          fill="none"
-                        >
-                          <polygon
-                            points="27,15 4.019,27.990 4.019,2.010"
-                            fill="white"
-                          />
-                        </svg>
-                      </button>
-                      <div class="order-process__video-overlay"></div>
-                    </div>
-                  </li>
-                  <li class="splide__slide">
-                    <div class="order-process__video-container">
-                      <video
-                        src="./images/video-4.MP4"
-                        class="order-process__video"
-                        loading="lazy"
-                        fetchpriority="low"
-                        preload="auto"
-                        muted
-                        poster=""
-                      ></video>
-                      <button class="order-process__slide-video-play">
-                        <svg
-                          width="30"
-                          height="30"
-                          viewBox="0 0 30 30"
-                          fill="none"
-                        >
-                          <polygon
-                            points="27,15 4.019,27.990 4.019,2.010"
-                            fill="white"
-                          />
-                        </svg>
-                      </button>
-                      <div class="order-process__video-overlay"></div>
-                    </div>
-                  </li>
-                  <li class="splide__slide">
-                    <div class="order-process__video-container">
-                      <video
-                        src="./images/video-5.MP4"
-                        class="order-process__video"
-                        loading="lazy"
-                        fetchpriority="low"
-                        preload="auto"
-                        muted
-                        poster=""
-                      ></video>
-                      <button class="order-process__slide-video-play">
-                        <svg
-                          width="30"
-                          height="30"
-                          viewBox="0 0 30 30"
-                          fill="none"
-                        >
-                          <polygon
-                            points="27,15 4.019,27.990 4.019,2.010"
-                            fill="white"
-                          />
-                        </svg>
-                      </button>
-                      <div class="order-process__video-overlay"></div>
-                    </div>
-                  </li>
-                </ul>
-                <div class="splider-custom__arrows-container">
-                  <div class="splider-custom__arrows-custom">
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--prev-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M0 8.24107V7.75893L5.64809 0.5H10.7155L4.98827 8L10.7155 15.5H5.64809L0 8.24107ZM7.28446 8.24107V7.75893L12.9326 0.5H18L12.2727 8L18 15.5H12.9326L7.28446 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                    <button
-                      class="splider-custom__arrow splider-custom__arrow--next-custom"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="16"
-                        viewBox="0 0 18 16"
-                        fill="none"
-                      >
-                        <path
-                          d="M18 8.24107V7.75893L12.3519 0.5H7.28446L13.0117 8L7.28446 15.5H12.3519L18 8.24107ZM10.7155 8.24107V7.75893L5.06745 0.5H0L5.72727 8L0 15.5H5.06745L10.7155 8.24107Z"
-                          fill="#7E7E13"
-                        />
-                      </svg>
-                    </button>
-                  </div>
-                  <div
-                    class="about-company__splide-pagination splide__pagination"
-                  ></div>
-                </div>
-              </div>
+          <form class="contacts__form">
+            <div class="contacts__input-container">
+              <label for="name" class="contacts__input-label">Имя</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Lorem ipsum"
+              />
             </div>
-          </div>
-        </div>
-
-        <div class="order-process__modal-bacdrop">
-          <div class="order-process__modal-content">
-            <button class="order-process__modal-close">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="20"
-                height="20"
-                viewBox="0 0 20 20"
-                fill="none"
+            <div class="contacts__input-container">
+              <label for="tel" class="contacts__input-label">Телефон*</label>
+              <input
+                id="tel"
+                name="tel"
+                type="tel"
+                placeholder="+XX (XXX) XXX-XX-XX"
+                required
+              />
+            </div>
+            <div class="contacts__input-container">
+              <label for="email" class="contacts__input-label">E-mail*</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="example@mail.com"
+                required
+              />
+            </div>
+            <div class="contacts__input-container">
+              <label for="message" class="contacts__input-label"
+                >Сообщение</label
               >
-                <path
-                  d="M18.875 3.875L16.125 1.125L10 7.375L3.875 1.125L1.125 3.875L7.375 10L1.125 16.125L3.875 18.875L10 12.625L16.125 18.875L18.875 16.125L12.625 10L18.875 3.875Z"
-                  fill="#7E7E13"
-                />
-              </svg>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Lorem ipsum dolor sit amet"
+              ></textarea>
+            </div>
+            <button type="submit" class="button-order contacts__button">
+              Отправить
             </button>
-          </div>
+          </form>
         </div>
       </section>
 
-      <section class="our-partners section why-ukropter">
-        <div class="container">
-          <div class="title-container-h2">
-            <h2 class="typography-h2">чому укроптер</h2>
-          </div>
-          <h3 class="our-developments__item-title start-partnership__title">
-            <span class="text-stack">
-              <span class="text-base typography-h3"
-                >Разом з виробами ми надаємо:</span
-              >
-              <span aria-hidden="true" class="text-pattern typography-h3"
-                >Разом з виробами ми надаємо:</span
-              >
-            </span>
-          </h3>
-          <ul class="advanteges__list why-we__list">
-            <li class="advanteges__item why-we__item">
-              <div class="why-we__item-title">
-                <p class="advanteges__item-text why-we__item-title-text">
-                  Обов'язкове навчання
-                </p>
-                <a
-                  href="https://gda.com.ua/about-us/"
-                  target="_blank"
-                  class="why-we__item-link"
-                >
-                  <img
-                    src="images/academy.svg"
-                    alt="Обов'язкове навчання"
-                    class="why-we__item-image"
-                    loading="lazy"
-                    fetchpriority="low"
-                  />
-                </a>
-              </div>
-              <p class="why-we__item-text">
-                Спільно з нашими партнерами Global Drone Academy ми надаємо
-                обов'язковий навчальний курс, який допоможе швидко та ефективно
-                опанувати управління дронами Ukropter. Навчання входить у
-                вартість виробів.
-              </p>
-            </li>
-            <li class="advanteges__item">
-              <p class="advanteges__item-text">Цілодобову техпідтримку</p>
-            </li>
-            <li class="advanteges__item">
-              <p class="advanteges__item-text">Гарантію на наші вироби</p>
-            </li>
-          </ul>
+      <section class="container section">
+        <div class="title-container-h2">
+          <h2 class="typography-h2">Дополнительная информация</h2>
         </div>
-      </section>
-
-      <section class="faq section">
-        <div class="container">
-          <div class="title-container-h2">
-            <h2 class="typography-h2">FAQ</h2>
-          </div>
-
-          <dropdown-list class="faq__list">
-            <li class="faq__item">
-              <button class="faq__button">
-                <p class="faq__item-title">
-                  Чи може цивільна особа купити дрон для ЗСУ?
-                </p>
-                <div class="faq__item-button-icon-container">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="15"
-                    height="19"
-                    viewBox="0 0 15 19"
-                    fill="none"
-                    class="faq__item-button-icon"
-                  >
-                    <path
-                      d="M7.25893 18.5H7.74107L15 12.8519V7.78446L7.5 13.5117L0 7.78446L0 12.8519L7.25893 18.5ZM7.25893 11.2155H7.74107L15 5.56745V0.5L7.5 6.22727L0 0.5L0 5.56745L7.25893 11.2155Z"
-                      fill="#7E7E13"
-                    />
-                  </svg>
-                </div>
-              </button>
-              <div class="faq__item-content">
-                <p class="faq__item-content-text">
-                  <strong
-                    >UKROPTER не продає деталі окремо - лише готову зібрану
-                    продукцію.</strong
-                  >
-                </p>
-              </div>
-            </li>
-            <li class="faq__item">
-              <button class="faq__button">
-                <p class="faq__item-title">
-                  Як військова частина може придбати дрони у UKROPTER?
-                </p>
-                <div class="faq__item-button-icon-container">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="15"
-                    height="19"
-                    viewBox="0 0 15 19"
-                    fill="none"
-                    class="faq__item-button-icon"
-                  >
-                    <path
-                      d="M7.25893 18.5H7.74107L15 12.8519V7.78446L7.5 13.5117L0 7.78446L0 12.8519L7.25893 18.5ZM7.25893 11.2155H7.74107L15 5.56745V0.5L7.5 6.22727L0 0.5L0 5.56745L7.25893 11.2155Z"
-                      fill="#7E7E13"
-                    />
-                  </svg>
-                </div>
-              </button>
-              <div class="faq__item-content">
-                <p class="faq__item-content-text">
-                  Військові частини можуть придбати дрони у UKROPTER,
-                  використовуючи кошти зі
-                  <strong>субвенцій місцевих адміністрацій</strong>.
-                  <br />
-                  <br />
-                  Ми працюємо на підставі офіційного договору, в якому
-                  зазначено, що
-                  <strong>кінцевим користувачем є Сили оборони України</strong>.
-                  Уся процедура передачі дронів документально фіксується: на
-                  підставі
-                  <strong
-                    >запиту та акту приймання-передачі від командира військової
-                    частини, завіреного його підписом та печаткою</strong
-                  >.
-                </p>
-              </div>
-            </li>
-            <li class="faq__item">
-              <button class="faq__button">
-                <p class="faq__item-title">Які терміни виготовлення дронів?</p>
-                <div class="faq__item-button-icon-container">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="15"
-                    height="19"
-                    viewBox="0 0 15 19"
-                    fill="none"
-                    class="faq__item-button-icon"
-                  >
-                    <path
-                      d="M7.25893 18.5H7.74107L15 12.8519V7.78446L7.5 13.5117L0 7.78446L0 12.8519L7.25893 18.5ZM7.25893 11.2155H7.74107L15 5.56745V0.5L7.5 6.22727L0 0.5L0 5.56745L7.25893 11.2155Z"
-                      fill="#7E7E13"
-                    />
-                  </svg>
-                </div>
-              </button>
-              <div class="faq__item-content">
-                <p class="faq__item-content-text">
-                  <strong
-                    >Стандартний термін виготовлення замовлення - від 30 до 45
-                    днів</strong
-                  >. Він може змінюватися залежно від обсягу, комплектації
-                  замовлення та завантаженості виробництва.
-                </p>
-              </div>
-            </li>
-            <li class="faq__item">
-              <button class="faq__button">
-                <p class="faq__item-title">
-                  Які сервісні гарантії отримують військові, використовуючи
-                  продукцію UKROPTER?
-                </p>
-                <div class="faq__item-button-icon-container">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="15"
-                    height="19"
-                    viewBox="0 0 15 19"
-                    fill="none"
-                    class="faq__item-button-icon"
-                  >
-                    <path
-                      d="M7.25893 18.5H7.74107L15 12.8519V7.78446L7.5 13.5117L0 7.78446L0 12.8519L7.25893 18.5ZM7.25893 11.2155H7.74107L15 5.56745V0.5L7.5 6.22727L0 0.5L0 5.56745L7.25893 11.2155Z"
-                      fill="#7E7E13"
-                    />
-                  </svg>
-                </div>
-              </button>
-              <div class="faq__item-content">
-                <p class="faq__item-content-text">
-                  Ми надаємо
-                  <strong>цілодобову технічну підтримку для військових</strong>,
-                  яка включає:
-                </p>
-                <br />
-                <ul class="faq__item-content-list">
-                  <li class="faq__item-content-list-item">
-                    <p class="faq__item-content-list-item-text">
-                      перепрошивку обладнання;
-                    </p>
-                  </li>
-                  <li class="faq__item-content-list-item">
-                    <p class="faq__item-content-list-item-text">
-                      підключення та налаштування;
-                    </p>
-                  </li>
-                  <li class="faq__item-content-list-item">
-                    <p class="faq__item-content-list-item-text">
-                      інші сервісні послуги, необхідні для підтримки
-                      працездатності дронів.
-                    </p>
-                  </li>
-                </ul>
-                <br />
-                <p class="faq__item-content-text">
-                  Ми гарантуємо
-                  <strong
-                    >надійність та ефективність нашої продукції у критичних
-                    умовах бойових завдань</strong
-                  >.
-                </p>
-              </div>
-            </li>
-          </dropdown-list>
-        </div>
-      </section>
-
-      <script src="js/dropdown-list.js"></script>
-      <section
-        class="media section section--dark dark-bg section--dark--media"
-        id="media"
-      >
-        <div class="container">
-          <div class="title-container-h2">
-            <h2 class="typography-h2">media</h2>
-          </div>
-          <div class="splide media__splide" id="our-developments-splide">
-            <div class="splide__track">
-              <ul class="splide__list">
-                <li class="splide__slide media__item">
-                  <a
-                    href="https://www.businessinsider.com/ukraine-developing-upgraded-versions-china-mavic-drones-export-limits-war-2025-1?IR=T&IR=C"
-                    target="_blank"
-                    class="media__item-container"
-                  >
-                    <div class="media__item-image">
-                      <img src="./images/media/insider.svg" alt="media-1" />
-                      <p class="media__item-date">01.02.2025</p>
-                    </div>
-                    <p class="media__item-title">
-                      Ukraine says it's developing upgraded versions of the
-                      Chinese-made Mavic drone
-                    </p>
-                    <p class="link-secondary media__item-link">
-                      <span>Читати більше</span>
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="22"
-                        height="22"
-                        viewBox="0 0 22 22"
-                        fill="none"
-                      >
-                        <path
-                          d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                          fill="#ECE014"
-                        />
-                      </svg>
-                    </p>
-                  </a>
-                  <a
-                    href="https://www.unian.ua/weapons/mavic-ukrajina-rozrobila-analogi-kitayskogo-drona-i-vikoristovuye-jih-na-fronti-12903231.html"
-                    target="_blank"
-                    class="media__item-container"
-                  >
-                    <div class="media__item-image">
-                      <img src="./images/media/unian.svg" alt="media-1" />
-                      <p class="media__item-date">02.02.2025</p>
-                    </div>
-                    <p class="media__item-title">
-                      Україна розробила аналоги китайського дрона Mavic і
-                      використовує їх на фронті
-                    </p>
-                    <p class="link-secondary media__item-link">
-                      <span>Читати більше</span>
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="22"
-                        height="22"
-                        viewBox="0 0 22 22"
-                        fill="none"
-                      >
-                        <path
-                          d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                          fill="#ECE014"
-                        />
-                      </svg>
-                    </p>
-                  </a>
-                </li>
-                <li class="splide__slide media__item">
-                  <a
-                    href="https://www.youtube.com/watch?v=NB50Y7be1gs&ab_channel=UATVEnglish"
-                    target="_blank"
-                    class="media__item-container"
-                  >
-                    <div class="media__item-image">
-                      <img src="./images/media/ua.svg" alt="media-1" />
-                      <p class="media__item-date">14.01.2024</p>
-                    </div>
-                    <p class="media__item-title">
-                      War is algebra | Cheap and accurate drone
-                    </p>
-                    <p class="link-secondary media__item-link">
-                      <span>Дивитись відео</span>
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="22"
-                        height="22"
-                        viewBox="0 0 22 22"
-                        fill="none"
-                      >
-                        <path
-                          d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                          fill="#ECE014"
-                        />
-                      </svg>
-                    </p>
-                  </a>
-                  <a
-                    href="https://focus.ua/digital/568703-ukraincy-sozdali-unikalnyy-dron-ukropter-dlya-vsu-tehnicheskie-harakteristiki-foto"
-                    target="_blank"
-                    class="media__item-container"
-                  >
-                    <div class="media__item-image">
-                      <img src="./images/media/Focus.svg" alt="media-1" />
-                      <p class="media__item-date">25.05.2023</p>
-                    </div>
-                    <p class="media__item-title">
-                      Українці створили унікальний дрон UKROPTER для ЗСУ:
-                      технічні характеристики
-                    </p>
-                    <p class="link-secondary media__item-link">
-                      <span>Читати більше</span>
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="22"
-                        height="22"
-                        viewBox="0 0 22 22"
-                        fill="none"
-                      >
-                        <path
-                          d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                          fill="#ECE014"
-                        />
-                      </svg>
-                    </p>
-                  </a>
-                </li>
-                <li class="splide__slide media__item">
-                  <a
-                    href="https://forbes.ua/money/zaminiti-kitay-ukraina-stvorila-10-analogiv-naypopulyarnishomu-dronu-dji-mavic-chim-voni-vidriznyayutsya-ta-chi-zdatni-zadovilniti-potrebi-zsu-detalna-infografika-14112024-24773"
-                    target="_blank"
-                    class="media__item-container"
-                  >
-                    <div class="media__item-image">
-                      <img src="./images/media/Forbes.svg" alt="media-1" />
-                      <p class="media__item-date">15.11.2024</p>
-                    </div>
-                    <p class="media__item-title">
-                      Місія – замінити Китай. Україна створила 10 аналогів
-                      найпопулярнішому дрону DJI Mavic
-                    </p>
-                    <p class="link-secondary media__item-link">
-                      <span>Читати більше</span>
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="22"
-                        height="22"
-                        viewBox="0 0 22 22"
-                        fill="none"
-                      >
-                        <path
-                          d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                          fill="#ECE014"
-                        />
-                      </svg>
-                    </p>
-                  </a>
-                  <a
-                    href="https://www.facebook.com/TheGazeDigitalPlatform/videos/1348725712443576/"
-                    target="_blank"
-                    class="media__item-container"
-                  >
-                    <div class="media__item-image">
-                      <img
-                        src="./images/media/the-gaze-seeklogo.svg"
-                        alt="media-1"
-                      />
-                      <p class="media__item-date">11.02.2024</p>
-                    </div>
-                    <p class="media__item-title">
-                      UKROPTER - most affordable, and super-efficient
-                      multifunctional drone
-                    </p>
-                    <p class="link-secondary media__item-link">
-                      <span>Читати більше</span>
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="22"
-                        height="22"
-                        viewBox="0 0 22 22"
-                        fill="none"
-                      >
-                        <path
-                          d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                          fill="#ECE014"
-                        />
-                      </svg>
-                    </p>
-                  </a>
-                </li>
-              </ul>
-              <div class="splider-custom__arrows-container">
-                <div class="splider-custom__arrows-custom">
-                  <button
-                    class="splider-custom__arrow splider-custom__arrow--prev-custom"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="18"
-                      height="16"
-                      viewBox="0 0 18 16"
-                      fill="none"
-                    >
-                      <path
-                        d="M0 8.24107V7.75893L5.64809 0.5H10.7155L4.98827 8L10.7155 15.5H5.64809L0 8.24107ZM7.28446 8.24107V7.75893L12.9326 0.5H18L12.2727 8L18 15.5H12.9326L7.28446 8.24107Z"
-                        fill="#7E7E13"
-                      />
-                    </svg>
-                  </button>
-
-                  <div
-                    class="media__splide-pagination splide__pagination"
-                  ></div>
-
-                  <button
-                    class="splider-custom__arrow splider-custom__arrow--next-custom"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="18"
-                      height="16"
-                      viewBox="0 0 18 16"
-                      fill="none"
-                    >
-                      <path
-                        d="M18 8.24107V7.75893L12.3519 0.5H7.28446L13.0117 8L7.28446 15.5H12.3519L18 8.24107ZM10.7155 8.24107V7.75893L5.06745 0.5H0L5.72727 8L0 15.5H5.06745L10.7155 8.24107Z"
-                        fill="#7E7E13"
-                      />
-                    </svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-          <ul class="media__list">
-            <li class="media__item">
-              <a
-                href="https://www.businessinsider.com/ukraine-developing-upgraded-versions-china-mavic-drones-export-limits-war-2025-1?IR=T&IR=C"
-                target="_blank"
-                class="media__item-container"
-              >
-                <div class="media__item-image">
-                  <img src="./images/media/insider.svg" alt="media-1" />
-                  <p class="media__item-date">01.02.2025</p>
-                </div>
-                <p class="media__item-title">
-                  Ukraine says it's developing upgraded versions of the
-                  Chinese-made Mavic drone
-                </p>
-                <p class="link-secondary media__item-link">
-                  <span>Читати більше</span>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="22"
-                    height="22"
-                    viewBox="0 0 22 22"
-                    fill="none"
-                  >
-                    <path
-                      d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                      fill="#ECE014"
-                    />
-                  </svg>
-                </p>
-              </a>
-              <a
-                href="https://www.unian.ua/weapons/mavic-ukrajina-rozrobila-analogi-kitayskogo-drona-i-vikoristovuye-jih-na-fronti-12903231.html"
-                target="_blank"
-                class="media__item-container"
-              >
-                <div class="media__item-image">
-                  <img src="./images/media/unian.svg" alt="media-1" />
-                  <p class="media__item-date">02.02.2025</p>
-                </div>
-                <p class="media__item-title">
-                  Україна розробила аналоги китайського дрона Mavic і
-                  використовує їх на фронті
-                </p>
-                <p class="link-secondary media__item-link">
-                  <span>Читати більше</span>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="22"
-                    height="22"
-                    viewBox="0 0 22 22"
-                    fill="none"
-                  >
-                    <path
-                      d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                      fill="#ECE014"
-                    />
-                  </svg>
-                </p>
-              </a>
-            </li>
-            <li class="media__item">
-              <a
-                href="https://www.youtube.com/watch?v=NB50Y7be1gs&ab_channel=UATVEnglish"
-                target="_blank"
-                class="media__item-container"
-              >
-                <div class="media__item-image">
-                  <img src="./images/media/ua.svg" alt="media-1" />
-                  <p class="media__item-date">14.01.2024</p>
-                </div>
-                <p class="media__item-title">
-                  War is algebra | Cheap and accurate drone
-                </p>
-                <p class="link-secondary media__item-link">
-                  <span>Дивитись відео</span>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="22"
-                    height="22"
-                    viewBox="0 0 22 22"
-                    fill="none"
-                  >
-                    <path
-                      d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                      fill="#ECE014"
-                    />
-                  </svg>
-                </p>
-              </a>
-              <a
-                href="https://focus.ua/digital/568703-ukraincy-sozdali-unikalnyy-dron-ukropter-dlya-vsu-tehnicheskie-harakteristiki-foto"
-                target="_blank"
-                class="media__item-container"
-              >
-                <div class="media__item-image">
-                  <img src="./images/media/Focus.svg" alt="media-1" />
-                  <p class="media__item-date">25.05.2023</p>
-                </div>
-                <p class="media__item-title">
-                  Українці створили унікальний дрон UKROPTER для ЗСУ: технічні
-                  характеристики
-                </p>
-                <p class="link-secondary media__item-link">
-                  <span>Читати більше</span>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="22"
-                    height="22"
-                    viewBox="0 0 22 22"
-                    fill="none"
-                  >
-                    <path
-                      d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                      fill="#ECE014"
-                    />
-                  </svg>
-                </p>
-              </a>
-            </li>
-            <li class="media__item">
-              <a
-                href="https://forbes.ua/money/zaminiti-kitay-ukraina-stvorila-10-analogiv-naypopulyarnishomu-dronu-dji-mavic-chim-voni-vidriznyayutsya-ta-chi-zdatni-zadovilniti-potrebi-zsu-detalna-infografika-14112024-24773"
-                target="_blank"
-                class="media__item-container"
-              >
-                <div class="media__item-image">
-                  <img src="./images/media/Forbes.svg" alt="media-1" />
-                  <p class="media__item-date">15.11.2024</p>
-                </div>
-                <p class="media__item-title">
-                  Місія – замінити Китай. Україна створила 10 аналогів
-                  найпопулярнішому дрону DJI Mavic
-                </p>
-                <p class="link-secondary media__item-link">
-                  <span>Читати більше</span>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="22"
-                    height="22"
-                    viewBox="0 0 22 22"
-                    fill="none"
-                  >
-                    <path
-                      d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                      fill="#ECE014"
-                    />
-                  </svg>
-                </p>
-              </a>
-              <a
-                href="https://www.facebook.com/TheGazeDigitalPlatform/videos/1348725712443576/"
-                target="_blank"
-                class="media__item-container"
-              >
-                <div class="media__item-image">
-                  <img
-                    src="./images/media/the-gaze-seeklogo.svg"
-                    alt="media-1"
-                  />
-                  <p class="media__item-date">11.02.2024</p>
-                </div>
-                <p class="media__item-title">
-                  UKROPTER - most affordable, and super-efficient
-                  multifunctional drone
-                </p>
-                <p class="link-secondary media__item-link">
-                  <span>Читати більше</span>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="22"
-                    height="22"
-                    viewBox="0 0 22 22"
-                    fill="none"
-                  >
-                    <path
-                      d="M17 11.2446V11.7554L12.6606 17H10.2385L14.6957 11.5L10.2385 6H12.6606L17 11.2446ZM12.7615 11.2446V11.7554L8.42202 17H6L10.4572 11.5L6 6H8.42202L12.7615 11.2446Z"
-                      fill="#ECE014"
-                    />
-                  </svg>
-                </p>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="contacts section" id="contacts">
-        <div class="container">
-          <div class="title-container-h2">
-            <h2 class="typography-h2">контакти</h2>
-          </div>
-
-          <div class="contacts__form-container">
-            <div class="contacts__form-container-left">
-              <h3 class="contacts__form-title">
-                <span class="text-stack">
-                  <span class="text-base typography-h3"
-                    >Ми завжди на зв'язку</span
-                  >
-                  <span aria-hidden="true" class="text-pattern typography-h3"
-                    >Ми завжди на зв'язку</span
-                  >
-                </span>
-              </h3>
-              <p class="contacts__form-container-left-text">
-                Заповни форму або напиши нам через WhatsApp чи Signal, і ми
-                оперативно відповімо на всі запитання.
-              </p>
-              <ul class="contacts__conact-list">
-                <li class="contacts__conact-item">
-                  <div class="contacts__conact-item-icon-container">
-                    <svg class="contacts__conact-item-icon">
-                      <use href="./images/sprite.svg#icon-Phone"></use>
-                    </svg>
-                  </div>
-                  <a
-                    href="https://api.whatsapp.com/send/?phone=380993564536&text&type=phone_number&app_absent=0"
-                    class="contacts__conact-item-link"
-                    target="_blank"
-                    >38 (099) 356 45 36 (WhatsApp & Signal)</a
-                  >
-                </li>
-                <li class="contacts__conact-item">
-                  <div class="contacts__conact-item-icon-container">
-                    <svg class="contacts__conact-item-icon">
-                      <use href="./images/sprite.svg#icon-At"></use>
-                    </svg>
-                  </div>
-                  <a
-                    href="mailto:pm.ukropter@gmail.com"
-                    class="contacts__conact-item-link"
-                    >pm.ukropter@gmail.com</a
-                  >
-                </li>
-                <li class="contacts__conact-item">
-                  <div class="contacts__conact-item-icon-container">
-                    <svg class="contacts__conact-item-icon">
-                      <use href="./images/sprite.svg#icon-Instagram-Icon"></use>
-                    </svg>
-                  </div>
-                  <a
-                    href="https://www.instagram.com/ukropter/"
-                    target="_blank"
-                    class="contacts__conact-item-link"
-                    >ukropter</a
-                  >
-                </li>
-              </ul>
-            </div>
-            <form id="contacts-form" class="contacts__form">
-              <div class="contacts__input-container">
-                <label for="name" class="contacts__input-label"
-                  >Твоє ім'я</label
-                >
-                <div>
-                  <input
-                    autocomplete="on"
-                    id="name"
-                    name="name"
-                    type="text"
-                    placeholder="Іван"
-                  />
-                </div>
-              </div>
-              <div class="contacts__input-container">
-                <label for="tel" class="contacts__input-label"
-                  >Номер телефону*</label
-                >
-                <div>
-                  <input
-                    id="tel"
-                    name="tel"
-                    type="tel"
-                    placeholder="38 (_) ___ __ __"
-                    required
-                  />
-                </div>
-                <p class="contacts__input-label-required">*обов'язкове поле</p>
-              </div>
-              <div class="contacts__input-container">
-                <label for="email" class="contacts__input-label">E-mail*</label>
-                <div>
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    placeholder="example@mail.com"
-                    required
-                  />
-                </div>
-                <p class="contacts__input-label-required">*обов'язкове поле</p>
-              </div>
-              <div class="contacts__input-container">
-                <label for="message" class="contacts__input-label"
-                  >Опис запиту</label
-                >
-                <div class="contacts__input-container-textarea">
-                  <textarea
-                    id="message"
-                    name="message"
-                    placeholder="Текст повідомлення"
-                  ></textarea>
-                  <p class="contacts__input-container-textarea-counter">
-                    <span>
-                      <span
-                        class="contacts__input-container-textarea-counter-value"
-                        >0</span
-                      ><span>/180</span>
-                    </span>
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="16"
-                      height="16"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                    >
-                      <g clip-path="url(#clip0_367_772)">
-                        <path
-                          d="M1 13L13 1"
-                          stroke="#61625A"
-                          stroke-opacity="0.25"
-                          stroke-width="1.5"
-                        />
-                        <path
-                          d="M8 15L15 8"
-                          stroke="#61625A"
-                          stroke-opacity="0.25"
-                          stroke-width="1.5"
-                        />
-                      </g>
-                      <defs>
-                        <clipPath id="clip0_367_772">
-                          <rect width="16" height="16" fill="white" />
-                        </clipPath>
-                      </defs>
-                    </svg>
-                  </p>
-                </div>
-              </div>
-              <div class="contacts__form-button-container">
-                <button type="submit" class="button-order contacts__button">
-                  надіслати запит
-                </button>
-
-                <p class="contacts__form-text">
-                  *Натискаючи на кнопку «Надіслати», я погоджуюся з
-                  <a
-                    href="./pages/policy-privacy/"
-                    class="contacts__form-text-link"
-                    >політикою конфіденційності компанії</a
-                  >
-                  та даю згоду на обробку своїх персональних даних.
-                </p>
-              </div>
-            </form>
-          </div>
-        </div>
+        <p class="section__text">
+          Важно: В стоимость всех тарифов обычно включены завтраки, безлимитное
+          пользование купелью на террасе и посещение лаундж-зоны с камином. В
+          праздничные дни (например, Новый год) цены могут быть значительно выше
+          и требуют индивидуального запроса.
+        </p>
       </section>
     </main>
+
     <footer class="section section--dark dark-bg footer">
       <div class="container">
         <div class="footer__container">
-          <a href="./index.html">
-            <img
-              src="./images/logo.svg"
-              alt="logo"
-              class="header__logo-img footer__logo-img"
-              loading="lazy"
-              fetchpriority="low"
-            />
+          <a href="./index.html" class="footer__logo">
+            <span class="footer__logo-text">Отель</span>
           </a>
           <nav class="header__nav footer__nav">
             <ul class="header__nav-list">
               <li class="header__nav-item">
-                <a href="#about-company" class="menu-link footer__nav-link">
-                  Про компанію
+                <a href="#about-hotel" class="menu-link footer__nav-link">
+                  Информация об отеле
                 </a>
               </li>
               <li class="header__nav-item">
-                <a href="#our-developments" class="menu-link footer__nav-link">
-                  Наші розробки
+                <a href="#services" class="menu-link footer__nav-link">
+                  Услуги
                 </a>
               </li>
               <li class="header__nav-item">
-                <a href="#reviews" class="menu-link footer__nav-link">
-                  Відгуки
+                <a href="#tariffs" class="menu-link footer__nav-link">
+                  Тарифы
                 </a>
               </li>
               <li class="header__nav-item">
-                <a href="#media" class="menu-link footer__nav-link"> Медіа </a>
+                <a href="#gallery" class="menu-link footer__nav-link">
+                  Фотогалерея
+                </a>
               </li>
               <li class="header__nav-item">
                 <a href="#contacts" class="menu-link footer__nav-link">
-                  Контакти
+                  Контакты
                 </a>
               </li>
             </ul>
           </nav>
-          <div class="header__buttons footer__buttons">
-            <a class="button-primary" href="./index.html#contacts-form">
-              Замовити <span class="button-primary__text">дрон</span>
-            </a>
-            <a class="button-secondary" href="./pages/bank/">
-              Підтримати
-              <span class="button-secondary__text">виробництво</span>
-            </a>
-          </div>
         </div>
-        <ul class="header__social-list footer__social-list">
-          <li class="header__social-item">
-            <a
-              href="https://www.instagram.com/ukropter/"
-              target="_blank"
-              class="social-link"
-            >
-              <svg class="social-icon">
-                <use href="./images/sprite.svg#icon-Instagram-Icon"></use>
-              </svg>
-            </a>
-          </li>
-        </ul>
         <p class="footer__copyright-container">
-          <span class="footer__copyright"
-            >Ukropter © 2025. Всі права захищено</span
-          >
-          <a href="./pages/policy-privacy/" class="footer__policy-link">
-            Політика конфіденційності
-          </a>
+          <span class="footer__copyright">© 2025. Все права защищено</span>
         </p>
       </div>
     </footer>
