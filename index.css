@@ -166,6 +166,9 @@ body.no-scroll {
   line-height: 120%;
   color: var(--color-primary-text-color);
   margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .tariffs__container {
@@ -2192,7 +2195,7 @@ table {
 
 .header {
   background-color: var(--color-primary-bg-color);
-  padding-top: 60px;
+  padding-top: 20px;
   padding-bottom: 20px;
   position: fixed;
   top: 0;
@@ -2204,6 +2207,7 @@ table {
 
 @media (min-width: 1024px) {
   .header {
+    display: none;
     padding-top: 24px;
     padding-bottom: 24px;
     background-color: var(--color-primary-bg-color);
@@ -2567,8 +2571,15 @@ header-element {
 .about-company__item-text {
   font-size: 20px;
   font-style: normal;
-  font-weight: 500;
+  font-weight: 700;
   line-height: 110%;
+  color: var(--color-primary-text-color);
+}
+
+.about-company__item-text span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 120%;
   color: var(--color-primary-text-color);
 }
 
@@ -4238,6 +4249,32 @@ header-element {
   @media screen and (min-width: 1024px) {
     display: none;
   }
+}
+
+.button-order {
+  background-color: var(--color-button-order-bg);
+  color: var(--color-button-order-text);
+  border: none;
+  padding: 16px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 120%;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.our-developments__item-text span {
+  display: block;
+}
+
+.our-developments__item-text span::before {
+  content: "• ";
+  margin-right: 8px;
+}
+
+p {
+  font-family: "Roboto", sans-serif !important;
 }
 
 
